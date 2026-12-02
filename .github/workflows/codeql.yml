@@ -24,4 +24,4 @@ jobs:
           languages: python
           build-mode: none
           queries: security-extended
-      - uses: github/codeql-action/analyze@d8073367669608af8fbcc5f63dd0a0d52bb90cff # v4
+      - uses: github/codeql-action/analyze@394261f58ca899c6084b9e4e4e20d50ca22a19f7 # v4
